@@ -32,4 +32,4 @@ Mapped stage-wise conversion across 27,209 sessions, isolated the largest drop-o
 
 ## Contact
 
-alokpalai@gmail.com
+alokpal0203@gmail.com
